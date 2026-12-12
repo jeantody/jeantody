@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff2bd6" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#ff2bd6"/>
+      <stop offset="1" stop-color="#00e5ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: 'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace; font-size: 16px; fill: #8b84a8; letter-spacing: 2px; }
+    .w { animation: wave 3s infinite ease-in-out; transform-origin: center; }
+    .f { animation: flick 5s infinite; }
+    @keyframes wave { 0%,100% { transform: scaleY(1); } 50% { transform: scaleY(.35); } }
+    @keyframes flick { 0%,100% { opacity: 1; } 61% { opacity: 1; } 62% { opacity: .3; } 63% { opacity: 1; } 65% { opacity: .5; } 66% { opacity: 1; } }
+  </style>
+  <path class="w" d="M0 40 Q 75 10 150 40 T 300 40 T 450 40 T 600 40 T 750 40 T 900 40 T 1050 40 T 1200 40" fill="none" stroke="url(#g)" stroke-width="2"/>
+  <text class="f" x="600" y="92" text-anchor="middle">// fim da transmissão · sinal mantido 24/7</text>
+</svg>

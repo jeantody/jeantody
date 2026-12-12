@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07060b"/>
+      <stop offset=".55" stop-color="#0e0a1a"/>
+      <stop offset="1" stop-color="#1b0a25"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".48" r=".55">
+      <stop offset="0" stop-color="#ff2bd6" stop-opacity=".20"/>
+      <stop offset=".5" stop-color="#7c3aed" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1.6" fill="#fff" opacity=".04"/>
+    </pattern>
+    <filter id="noise" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3">
+        <animate attributeName="seed" values="1;2;3;4;5;6;7;8" dur=".8s" repeatCount="indefinite" calcMode="discrete"/>
+      </feTurbulence>
+      <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .07 0"/>
+    </filter>
+    <clipPath id="sliceA"><rect x="0" y="122" width="1200" height="16"/></clipPath>
+    <clipPath id="sliceB"><rect x="0" y="162" width="1200" height="11"/></clipPath>
+    <clipPath id="type">
+      <rect x="150" y="215" width="0" height="45">
+        <animate attributeName="width" values="0;0;900" keyTimes="0;.25;1" dur="3.4s" fill="freeze"/>
+      </rect>
+    </clipPath>
+  </defs>
+  <style>
+    text { font-family: 'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace; }
+    .big { font-size: 112px; font-weight: 800; letter-spacing: 8px; }
+    .c { fill: #00e5ff; mix-blend-mode: screen; animation: gc 3.6s infinite step-end; }
+    .m { fill: #ff2bd6; mix-blend-mode: screen; animation: gm 3.6s infinite step-end; }
+    .w { fill: #f4f1ff; }
+    .sa { fill: #f4f1ff; animation: sa 3.6s infinite step-end; }
+    .sb { fill: #00e5ff; animation: sb 3.6s infinite step-end; }
+    .sub { font-size: 24px; fill: #c9c3e6; }
+    .p { fill: #ff2bd6; }
+    .cur { fill: #00e5ff; animation: blink 1s infinite step-end; }
+    .hud { font-size: 15px; fill: #8b84a8; letter-spacing: 1px; }
+    .rec { fill: #ff2b5e; animation: blink 1.4s infinite step-end; }
+    .tick { font-size: 15px; fill: #6f6890; }
+    .flick { animation: flick 7s infinite; }
+    @keyframes gc { 0%{transform:translate(-4px,0)} 12%{transform:translate(-16px,2px)} 14%{transform:translate(-4px,0)} 51%{transform:translate(9px,-3px)} 53%{transform:translate(-4px,0)} 80%{transform:translate(-22px,0)} 81%{transform:translate(-4px,0)} }
+    @keyframes gm { 0%{transform:translate(4px,0)} 12%{transform:translate(15px,-2px)} 14%{transform:translate(4px,0)} 51%{transform:translate(-10px,3px)} 53%{transform:translate(4px,0)} 80%{transform:translate(20px,1px)} 81%{transform:translate(4px,0)} }
+    @keyframes sa { 0%{transform:translateX(0);opacity:0} 12%{transform:translateX(34px);opacity:1} 14%{opacity:0} 80%{transform:translateX(-40px);opacity:1} 82%{opacity:0} }
+    @keyframes sb { 0%{opacity:0} 51%{transform:translateX(-28px);opacity:.9} 54%{opacity:0} }
+    @keyframes blink { 0%{opacity:1} 50%{opacity:0} }
+    @keyframes flick { 0%,100%{opacity:1} 41%{opacity:1} 42%{opacity:.55} 43%{opacity:1} 44%{opacity:.7} 45%{opacity:1} }
+  </style>
+
+  <rect width="1200" height="340" fill="url(#bg)"/>
+  <rect width="1200" height="340" fill="url(#glow)"/>
+
+  <!-- câmera / viewfinder -->
+  <g stroke="#ff2bd6" stroke-width="2" fill="none" opacity=".7">
+    <path d="M28 58 V28 H58"/><path d="M1142 28 H1172 V58"/>
+    <path d="M28 282 V312 H58"/><path d="M1172 282 V312 H1142"/>
+  </g>
+  <circle class="rec" cx="56" cy="54" r="6"/>
+  <text class="hud" x="70" y="59">REC  CH-01  ·  SINAL: OK</text>
+  <text class="hud" x="1144" y="59" text-anchor="end">jeantody@github  ·  BR  ·  online desde 2020</text>
+
+  <!-- título com aberração cromática -->
+  <g class="flick">
+    <text class="big c" x="600" y="178" text-anchor="middle">jeantody</text>
+    <text class="big m" x="600" y="178" text-anchor="middle">jeantody</text>
+    <text class="big w" x="600" y="178" text-anchor="middle">jeantody</text>
+    <g clip-path="url(#sliceA)"><text class="big sa" x="600" y="178" text-anchor="middle">jeantody</text></g>
+    <g clip-path="url(#sliceB)"><text class="big sb" x="600" y="178" text-anchor="middle">jeantody</text></g>
+  </g>
+
+  <!-- subtítulo digitando -->
+  <g clip-path="url(#type)">
+    <text class="sub" x="600" y="246" text-anchor="middle"><tspan class="p">&gt;</tspan> infraestrutura · observabilidade · IA local · automação<tspan class="cur">▌</tspan></text>
+  </g>
+
+  <!-- ticker -->
+  <line x1="28" y1="284" x2="1172" y2="284" stroke="#2a2140"/>
+  <svg x="70" y="286" width="1060" height="26">
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1400 0" dur="32s" repeatCount="indefinite"/>
+      <text class="tick" x="0" y="18" textLength="1400" lengthAdjust="spacing">zabbix ▸ grafana ▸ prometheus ▸ loki ▸ alloy ▸ glpi ▸ chatwoot ▸ asterisk ▸ docker ▸ ollama ▸ claude code ▸ python ▸ go ▸ powershell ▸</text>
+      <text class="tick" x="1400" y="18" textLength="1400" lengthAdjust="spacing">zabbix ▸ grafana ▸ prometheus ▸ loki ▸ alloy ▸ glpi ▸ chatwoot ▸ asterisk ▸ docker ▸ ollama ▸ claude code ▸ python ▸ go ▸ powershell ▸</text>
+    </g>
+  </svg>
+
+  <rect width="1200" height="340" fill="url(#scan)"/>
+  <rect width="1200" height="340" filter="url(#noise)"/>
+</svg>
