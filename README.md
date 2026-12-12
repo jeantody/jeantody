@@ -7,7 +7,7 @@ If a dashboard is blinking red, I'm probably already looking at it.
 
 I design the observability, automation and self-hosted AI that keep multi-site infrastructure running: from the first packet to the 3 a.m. alert.
 
-<img src="assets/neofetch.svg?v=3" width="100%" alt="neofetch: jean@navi"/>
+<img src="assets/neofetch.svg?v=4" width="100%" alt="neofetch: jean@navi"/>
 
 ### `> tail -f /var/log/now.log`
 
@@ -19,7 +19,8 @@ I design the observability, automation and self-hosted AI that keep multi-site i
 | 🤖 **Agents** | Claude Code, Jev, Codex and Hermes with persistent long-term memory via [ai-memory](https://github.com/akitaonrails/ai-memory) |
 | ⚙️ **Automation** | Zero-touch Windows fleet provisioning: hash-verified offline installers, naming policy and auto-enrollment in Zabbix/GLPI |
 | ☎️ **VoIP** | Asterisk/FreePBX/Issabel instrumented with extension, trunk and operator metrics in Prometheus |
-| 🖥️ **Homelab** | Proxmox VE hypervisor and a NAS for storage, plus a laptop turned third monitor with Sunshine + Moonlight (~12 ms latency) |
+| 🌐 **Network** | MikroTik routing and Ubiquiti UniFi OS managed networks |
+| 🖥️ **Homelab** | Proxmox VE and VirtualBox for virtualization, TrueNAS for storage, plus a laptop turned third monitor with Sunshine + Moonlight (~12 ms latency) |
 
 ### `> grafana --dashboard jeantody`
 
@@ -33,7 +34,10 @@ I design the observability, automation and self-hosted AI that keep multi-site i
   <img src="https://skillicons.dev/icons?i=grafana,prometheus,nginx,mysql,postgres,cloudflare,git,githubactions,vscode,md&perline=10&theme=dark" alt="stack 2"/>
   <br/>
   <img src="https://img.shields.io/badge/Proxmox_VE-e57000?style=flat-square&logo=proxmox&logoColor=white" alt="Proxmox VE"/>
-  <img src="https://img.shields.io/badge/NAS-3a3f4b?style=flat-square" alt="NAS"/>
+  <img src="https://img.shields.io/badge/VirtualBox-183a61?style=flat-square&logo=virtualbox&logoColor=white" alt="VirtualBox"/>
+  <img src="https://img.shields.io/badge/TrueNAS-0095d5?style=flat-square&logo=truenas&logoColor=white" alt="TrueNAS"/>
+  <img src="https://img.shields.io/badge/MikroTik-293239?style=flat-square&logo=mikrotik&logoColor=white" alt="MikroTik"/>
+  <img src="https://img.shields.io/badge/UniFi_OS-0559c9?style=flat-square&logo=ubiquiti&logoColor=white" alt="Ubiquiti UniFi OS"/>
   <img src="https://img.shields.io/badge/Zabbix-d40000?style=flat-square" alt="Zabbix"/>
   <img src="https://img.shields.io/badge/Loki-f46800?style=flat-square&logo=grafana&logoColor=white" alt="Loki"/>
   <img src="https://img.shields.io/badge/GLPI-0c2c64?style=flat-square" alt="GLPI"/>

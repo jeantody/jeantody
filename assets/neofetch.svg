@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="690" viewBox="0 0 1200 690">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="718" viewBox="0 0 1200 718">
   <defs>
     <radialGradient id="vig" cx=".5" cy=".5" r=".75">
       <stop offset=".55" stop-color="#000" stop-opacity="0"/>
@@ -12,7 +12,7 @@
       <rect width="4" height="1" fill="#efe6d6" opacity=".03"/>
     </pattern>
     <filter id="soft"><feGaussianBlur stdDeviation="1.1"/></filter>
-    <clipPath id="win"><rect x="1" y="1" width="1198" height="688" rx="6"/></clipPath>
+    <clipPath id="win"><rect x="1" y="1" width="1198" height="716" rx="6"/></clipPath>
   </defs>
   <style>
     text { font-family: 'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace; font-size: 17px; }
@@ -51,7 +51,7 @@
   </style>
 
   <g clip-path="url(#win)">
-  <rect width="1200" height="690" fill="#0b0a0d"/>
+  <rect width="1200" height="718" fill="#0b0a0d"/>
   <ellipse cx="245" cy="388" rx="300" ry="210" fill="url(#glow)"/>
 
   <!-- the wires hum -->
@@ -62,35 +62,35 @@
     <path d="M1184 117 Q587.0 218 -10 118"/>
   </g>
   <g fill="#1c191f">
-    <rect x="1145" y="48" width="10" height="690"/>
+    <rect x="1145" y="48" width="10" height="718"/>
     <rect x="1106" y="88" width="88" height="7"/>
     <rect x="1118" y="104" width="64" height="5"/>
   </g>
 
   <!-- red shadows -->
   <g fill="#a3192b" opacity=".22" filter="url(#soft)">
-    <circle cx="205" cy="519" r="6"/>
-    <circle cx="373" cy="506" r="2.5"/>
-    <circle cx="460" cy="568" r="2.5"/>
-    <circle cx="227" cy="574" r="2.5"/>
-    <circle cx="299" cy="527" r="2.5"/>
-    <circle cx="84" cy="555" r="6"/>
-    <circle cx="75" cy="530" r="2.5"/>
-    <circle cx="322" cy="554" r="2.5"/>
-    <circle cx="463" cy="572" r="2.5"/>
-    <circle cx="154" cy="580" r="2.5"/>
-    <circle cx="335" cy="574" r="6"/>
-    <circle cx="65" cy="528" r="2.5"/>
-    <circle cx="325" cy="609" r="3.5"/>
-    <circle cx="188" cy="553" r="3.5"/>
-    <circle cx="316" cy="515" r="4.5"/>
-    <circle cx="326" cy="604" r="3.5"/>
-    <circle cx="92" cy="574" r="3.5"/>
-    <circle cx="230" cy="512" r="2.5"/>
-    <circle cx="328" cy="507" r="3.5"/>
-    <circle cx="294" cy="587" r="6"/>
-    <circle cx="437" cy="540" r="6"/>
-    <circle cx="339" cy="618" r="6"/>
+    <circle cx="205" cy="547" r="6"/>
+    <circle cx="373" cy="534" r="2.5"/>
+    <circle cx="460" cy="596" r="2.5"/>
+    <circle cx="227" cy="602" r="2.5"/>
+    <circle cx="299" cy="555" r="2.5"/>
+    <circle cx="84" cy="583" r="6"/>
+    <circle cx="75" cy="558" r="2.5"/>
+    <circle cx="322" cy="582" r="2.5"/>
+    <circle cx="463" cy="600" r="2.5"/>
+    <circle cx="154" cy="608" r="2.5"/>
+    <circle cx="335" cy="602" r="6"/>
+    <circle cx="65" cy="556" r="2.5"/>
+    <circle cx="325" cy="637" r="3.5"/>
+    <circle cx="188" cy="581" r="3.5"/>
+    <circle cx="316" cy="543" r="4.5"/>
+    <circle cx="326" cy="632" r="3.5"/>
+    <circle cx="92" cy="602" r="3.5"/>
+    <circle cx="230" cy="540" r="2.5"/>
+    <circle cx="328" cy="535" r="3.5"/>
+    <circle cx="294" cy="615" r="6"/>
+    <circle cx="437" cy="568" r="6"/>
+    <circle cx="339" cy="646" r="6"/>
   </g>
 
   <!-- title bar -->
@@ -180,30 +180,31 @@
     <text class="l" x="545" y="312" style="animation-delay:0.85s"><tspan class="k">VoIP</tspan><tspan class="v" x="715">Asterisk · FreePBX · Issabel</tspan></text>
     <text class="l" x="545" y="340" style="animation-delay:0.93s"><tspan class="k">AI</tspan><tspan class="v" x="715">Self-hosted LLMs · RAG · Ollama</tspan></text>
     <text class="l" x="545" y="368" style="animation-delay:1.01s"><tspan class="k">Agents</tspan><tspan class="v" x="715">Claude Code · Jev · Codex · Hermes</tspan></text>
-    <text class="l" x="545" y="396" style="animation-delay:1.09s"><tspan class="k">Hypervisor</tspan><tspan class="v" x="715">Proxmox VE</tspan></text>
-    <text class="l" x="545" y="424" style="animation-delay:1.17s"><tspan class="k">Storage</tspan><tspan class="v" x="715">NAS</tspan></text>
-    <text class="l" x="545" y="452" style="animation-delay:1.25s"><tspan class="k">Platform</tspan><tspan class="v" x="715">Debian · Docker · Nginx Proxy Manager</tspan></text>
-    <text class="l" x="545" y="480" style="animation-delay:1.33s"><tspan class="k">Automation</tspan><tspan class="v" x="715">bash · PowerShell · Go CLIs</tspan></text>
-    <text class="l" x="545" y="508" style="animation-delay:1.41s"><tspan class="k">Languages</tspan><tspan class="v" x="715">Python · Go · TypeScript · PHP · Ruby</tspan></text>
-    <text class="l" x="545" y="536" style="animation-delay:1.49s"><tspan class="k">Homelab</tspan><tspan class="v" x="715">Sunshine + Moonlight · ~12 ms</tspan></text>
-    <text class="l" x="545" y="564" style="animation-delay:1.57s"><tspan class="k">Off-duty</tspan><tspan class="v" x="715">anime · music · OSINT</tspan></text>
-    <g class="l" style="animation-delay:1.75s">
-      <rect x="545" y="590" width="44" height="20" fill="#0b0a0d"/>
-      <rect x="589" y="590" width="44" height="20" fill="#3a1418"/>
-      <rect x="633" y="590" width="44" height="20" fill="#a3192b"/>
-      <rect x="677" y="590" width="44" height="20" fill="#e0384f"/>
-      <rect x="721" y="590" width="44" height="20" fill="#d99aa6"/>
-      <rect x="765" y="590" width="44" height="20" fill="#8f86a6"/>
-      <rect x="809" y="590" width="44" height="20" fill="#bdb3a2"/>
-      <rect x="853" y="590" width="44" height="20" fill="#efe6d6"/>
+    <text class="l" x="545" y="396" style="animation-delay:1.09s"><tspan class="k">Hypervisor</tspan><tspan class="v" x="715">Proxmox VE · VirtualBox</tspan></text>
+    <text class="l" x="545" y="424" style="animation-delay:1.17s"><tspan class="k">Storage</tspan><tspan class="v" x="715">TrueNAS</tspan></text>
+    <text class="l" x="545" y="452" style="animation-delay:1.25s"><tspan class="k">Network</tspan><tspan class="v" x="715">MikroTik · Ubiquiti UniFi OS</tspan></text>
+    <text class="l" x="545" y="480" style="animation-delay:1.33s"><tspan class="k">Platform</tspan><tspan class="v" x="715">Debian · Docker · Nginx Proxy Manager</tspan></text>
+    <text class="l" x="545" y="508" style="animation-delay:1.41s"><tspan class="k">Automation</tspan><tspan class="v" x="715">bash · PowerShell · Go CLIs</tspan></text>
+    <text class="l" x="545" y="536" style="animation-delay:1.49s"><tspan class="k">Languages</tspan><tspan class="v" x="715">Python · Go · TypeScript · PHP · Ruby</tspan></text>
+    <text class="l" x="545" y="564" style="animation-delay:1.57s"><tspan class="k">Homelab</tspan><tspan class="v" x="715">Sunshine + Moonlight · ~12 ms</tspan></text>
+    <text class="l" x="545" y="592" style="animation-delay:1.65s"><tspan class="k">Off-duty</tspan><tspan class="v" x="715">anime · music · OSINT</tspan></text>
+    <g class="l" style="animation-delay:1.83s">
+      <rect x="545" y="618" width="44" height="20" fill="#0b0a0d"/>
+      <rect x="589" y="618" width="44" height="20" fill="#3a1418"/>
+      <rect x="633" y="618" width="44" height="20" fill="#a3192b"/>
+      <rect x="677" y="618" width="44" height="20" fill="#e0384f"/>
+      <rect x="721" y="618" width="44" height="20" fill="#d99aa6"/>
+      <rect x="765" y="618" width="44" height="20" fill="#8f86a6"/>
+      <rect x="809" y="618" width="44" height="20" fill="#bdb3a2"/>
+      <rect x="853" y="618" width="44" height="20" fill="#efe6d6"/>
     </g>
 
-  <text x="30" y="656"><tspan class="user">jean</tspan><tspan class="at">@</tspan><tspan class="host">navi</tspan><tspan class="dim">:~$ </tspan><tspan class="cur">█</tspan></text>
-  <text class="dim" x="1170" y="656" text-anchor="end" font-size="13">layer:07 · signal held 24/7</text>
+  <text x="30" y="684"><tspan class="user">jean</tspan><tspan class="at">@</tspan><tspan class="host">navi</tspan><tspan class="dim">:~$ </tspan><tspan class="cur">█</tspan></text>
+  <text class="dim" x="1170" y="684" text-anchor="end" font-size="13">layer:07 · signal held 24/7</text>
 
-  <rect width="1200" height="690" fill="url(#scan)"/>
-  <rect width="1200" height="690" fill="url(#vig)"/>
-  <rect class="flick" width="1200" height="690" fill="#efe6d6" opacity="0"/>
+  <rect width="1200" height="718" fill="url(#scan)"/>
+  <rect width="1200" height="718" fill="url(#vig)"/>
+  <rect class="flick" width="1200" height="718" fill="#efe6d6" opacity="0"/>
   </g>
-  <rect x="1" y="1" width="1198" height="688" rx="6" fill="none" stroke="#2a2228" stroke-width="2"/>
+  <rect x="1" y="1" width="1198" height="716" rx="6" fill="none" stroke="#2a2228" stroke-width="2"/>
 </svg>
