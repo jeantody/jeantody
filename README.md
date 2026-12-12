@@ -65,12 +65,8 @@ https://github.com/user-attachments/assets/a66b4a09-8c1d-4445-9994-26311aaadace
 
 <sub>🎞️ Fora do terminal: anime (de preferência com upscale), música com letra sincronizada e uma pitada de OSINT.</sub>
 
-### `> snake --contribuicoes`
+### `> git log --graph --ultimo-ano`
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jeantody/jeantody/output/snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jeantody/jeantody/output/snake-light.svg"/>
-  <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/jeantody/jeantody/output/snake-dark.svg" width="100%"/>
-</picture>
+<img src="assets/contribuicoes.svg" width="100%" alt="Gráfico de contribuições do último ano"/>
 
 <img src="assets/footer.svg" width="100%" alt="fim da transmissão"/>
