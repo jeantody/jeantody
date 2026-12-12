@@ -9,7 +9,7 @@ If a dashboard is blinking red, I'm probably already looking at it.
 
 I design the observability, automation and self-hosted AI that keep multi-site infrastructure running: from the first packet to the 3 a.m. alert.
 
-<img src="assets/neofetch.svg" width="100%" alt="neofetch: jean@homelab"/>
+<img src="assets/neofetch.svg?v=2" width="100%" alt="neofetch: jean@homelab"/>
 
 ### `> tail -f /var/log/now.log`
 
@@ -25,7 +25,7 @@ I design the observability, automation and self-hosted AI that keep multi-site i
 
 ### `> grafana --dashboard jeantody`
 
-<img src="assets/painel.svg" width="100%" alt="Grafana-style status dashboard"/>
+<img src="assets/painel.svg?v=2" width="100%" alt="Grafana-style status dashboard"/>
 
 ### `> ls ~/stack`
 
@@ -46,6 +46,6 @@ I design the observability, automation and self-hosted AI that keep multi-site i
 
 ### `> git log --graph --last-year`
 
-<img src="assets/contribuicoes.svg" width="100%" alt="Contribution graph for the last year"/>
+<img src="assets/contribuicoes.svg?v=2" width="100%" alt="Contribution graph for the last year"/>
 
-<img src="assets/footer.svg" width="100%" alt="end of transmission"/>
+<img src="assets/footer.svg?v=2" width="100%" alt="end of transmission"/>
