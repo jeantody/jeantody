@@ -59,8 +59,8 @@
     <path d="M28 282 V312 H58"/><path d="M1172 282 V312 H1142"/>
   </g>
   <circle class="rec" cx="56" cy="54" r="6"/>
-  <text class="hud" x="70" y="59">REC  CH-01  ·  SINAL: OK</text>
-  <text class="hud" x="1144" y="59" text-anchor="end">jeantody@github  ·  BR  ·  online desde 2020</text>
+  <text class="hud" x="70" y="59">REC  CH-01  ·  SIGNAL: OK</text>
+  <text class="hud" x="1144" y="59" text-anchor="end">jeantody@github  ·  BR  ·  online since 2020</text>
 
   <!-- título com aberração cromática -->
   <g class="flick">
@@ -73,7 +73,7 @@
 
   <!-- subtítulo digitando -->
   <g clip-path="url(#type)">
-    <text class="sub" x="600" y="246" text-anchor="middle"><tspan class="p">&gt;</tspan> infraestrutura · observabilidade · IA local · automação<tspan class="cur">▌</tspan></text>
+    <text class="sub" x="600" y="246" text-anchor="middle"><tspan class="p">&gt;</tspan> infrastructure · observability · local AI · automation<tspan class="cur">▌</tspan></text>
   </g>
 
   <!-- ticker -->

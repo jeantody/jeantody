@@ -4,25 +4,28 @@ https://github.com/user-attachments/assets/a66b4a09-8c1d-4445-9994-26311aaadace
 
 ### `> whoami`
 
-Sou o **Jean**. Passo os dias fazendo servidor contar o que está sentindo.
-Se tem um painel piscando em vermelho, provavelmente eu já estou olhando para ele.
+I'm **Jean**. I spend my days making servers tell me how they feel.
+If a dashboard is blinking red, I'm probably already looking at it.
+
+I design the observability, automation and self-hosted AI that keep multi-site infrastructure running: from the first packet to the 3 a.m. alert.
 
 <img src="assets/neofetch.svg" width="100%" alt="neofetch: jean@homelab"/>
 
-### `> cat /var/log/agora.log`
+### `> tail -f /var/log/now.log`
 
-| Frente | Em execução |
+| Track | Running |
 |:--|:--|
-| 🔭 **Observabilidade** | Alloy → Loki/Prometheus → Grafana, alertas no Zabbix e muitos dashboards|
-| 🧠 **IA local** | LLMs de ~4B + RAG |
-| 🤖 **Agentes** | Claude Code, Jev, Codex e Hermes com memória de longo prazo via [ai-memory](https://github.com/akitaonrails/ai-memory) |
-| 🪛 **Automação** | Instalação Windows + Zabbix/GLPI em dois cliques |
-| ☎️ **Telefonia** | Asterisk/FreePBX/Issabel com métricas de ramais e operador |
-| 🖥️ **Homelab** | Um notebook virou meu 3º monitor com Sunshine + Moonlight (~12 ms) |
+| 🔭 **Observability** | End-to-end telemetry pipeline (Alloy → Loki/Prometheus → Grafana) with Zabbix alerting and dashboards-as-code versioned in Git |
+| 🛡️ **Security** | Building a dedicated SOC view, decoupled from the NOC, on top of the same telemetry |
+| 🧠 **Local AI** | Self-hosted LLMs + RAG: private, on-prem inference, benchmarked against real business workloads |
+| 🤖 **Agents** | Claude Code, Jev, Codex and Hermes with persistent long-term memory via [ai-memory](https://github.com/akitaonrails/ai-memory) |
+| ⚙️ **Automation** | Zero-touch Windows fleet provisioning: hash-verified offline installers, naming policy and auto-enrollment in Zabbix/GLPI |
+| ☎️ **VoIP** | Asterisk/FreePBX/Issabel instrumented with extension, trunk and operator metrics in Prometheus |
+| 🖥️ **Homelab** | Turned a laptop into a third monitor with Sunshine + Moonlight (~12 ms latency) |
 
-### `> grafana --painel jeantody`
+### `> grafana --dashboard jeantody`
 
-<img src="assets/painel.svg" width="100%" alt="Painel no estilo Grafana com o status do Jean"/>
+<img src="assets/painel.svg" width="100%" alt="Grafana-style status dashboard"/>
 
 ### `> ls ~/stack`
 
@@ -39,10 +42,10 @@ Se tem um painel piscando em vermelho, provavelmente eu já estou olhando para e
   <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
   <img src="https://img.shields.io/badge/Claude_Code-d97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code"/>
 </p>
-<sub>🎞️ Fora do terminal: anime (de preferência com upscale), música com letra sincronizada e uma pitada de OSINT.</sub>
+<sub>🎞️ Off-duty: anime (preferably upscaled), music with synced lyrics and a pinch of OSINT.</sub>
 
-### `> git log --graph --ultimo-ano`
+### `> git log --graph --last-year`
 
-<img src="assets/contribuicoes.svg" width="100%" alt="Gráfico de contribuições do último ano"/>
+<img src="assets/contribuicoes.svg" width="100%" alt="Contribution graph for the last year"/>
 
-<img src="assets/footer.svg" width="100%" alt="fim da transmissão"/>
+<img src="assets/footer.svg" width="100%" alt="end of transmission"/>

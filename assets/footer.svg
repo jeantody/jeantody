@@ -14,5 +14,5 @@
     @keyframes flick { 0%,100% { opacity: 1; } 61% { opacity: 1; } 62% { opacity: .3; } 63% { opacity: 1; } 65% { opacity: .5; } 66% { opacity: 1; } }
   </style>
   <path class="w" d="M0 40 Q 75 10 150 40 T 300 40 T 450 40 T 600 40 T 750 40 T 900 40 T 1050 40 T 1200 40" fill="none" stroke="url(#g)" stroke-width="2"/>
-  <text class="f" x="600" y="92" text-anchor="middle">// fim da transmissão · sinal mantido 24/7</text>
+  <text class="f" x="600" y="92" text-anchor="middle">// end of transmission · signal held 24/7</text>
 </svg>

@@ -32,7 +32,7 @@ LEVEL = {
     "THIRD_QUARTILE": "#b02aa8",
     "FOURTH_QUARTILE": "#ff2bd6",
 }
-MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
+MESES = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
 
 def fetch():
@@ -72,7 +72,7 @@ def build(cal):
                 f'style="animation-delay:{delay:.2f}s"><title>{d["date"]}: {d["contributionCount"]}</title></rect>'
             )
 
-    dias = ["", "seg", "", "qua", "", "sex", ""]
+    dias = ["", "Mon", "", "Wed", "", "Fri", ""]
     for i, nome in enumerate(dias):
         if nome:
             parts.append(f'<text class="lbl" x="{x0 - 10:.0f}" y="{y0 + i * step + 12}" text-anchor="end">{nome}</text>')
@@ -84,7 +84,7 @@ def build(cal):
     )
     h = y_leg + 30
     total = cal["totalContributions"]
-    melhor = f'{best["date"][8:10]}/{best["date"][5:7]}'
+    melhor = MESES[int(best["date"][5:7]) - 1] + " " + str(int(best["date"][8:10]))
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="{h}" viewBox="0 0 1200 {h}">
   <defs>
@@ -109,10 +109,10 @@ def build(cal):
   <rect width="1200" height="{h}" rx="12" fill="#0a0911" stroke="#2a2140" stroke-width="2"/>
   {"".join(parts)}
   <rect class="sweep" x="{x0 - 60:.0f}" y="{y0 - 6}" width="60" height="{7 * step + 8}" fill="url(#scan)"/>
-  <text class="t" x="{x0:.0f}" y="{y_leg}"><tspan class="k">{total}</tspan> contribuições no último ano  ·  <tspan class="k">{active}</tspan> dias ativos  ·  pico em <tspan class="k">{melhor}</tspan></text>
-  <text class="lbl" x="{x0 + grid_w - 160:.0f}" y="{y_leg}" text-anchor="end">menos</text>
+  <text class="t" x="{x0:.0f}" y="{y_leg}"><tspan class="k">{total}</tspan> contributions in the last year  ·  <tspan class="k">{active}</tspan> active days  ·  peak on <tspan class="k">{melhor}</tspan></text>
+  <text class="lbl" x="{x0 + grid_w - 160:.0f}" y="{y_leg}" text-anchor="end">less</text>
   {legend}
-  <text class="lbl" x="{x0 + grid_w - 150 + 5 * 22 + 4:.0f}" y="{y_leg}">mais</text>
+  <text class="lbl" x="{x0 + grid_w - 150 + 5 * 22 + 4:.0f}" y="{y_leg}">more</text>
 </svg>
 '''
 

@@ -37,7 +37,7 @@
 
   <text x="40" y="88"><tspan class="prompt">jean@homelab</tspan><tspan class="dim">:</tspan><tspan class="host">~</tspan><tspan class="dim">$ </tspan><tspan class="v">neofetch</tspan></text>
 
-  <!-- o olho que tudo monitora -->
+  <!-- always watching. -->
   <g xml:space="preserve" class="ascii l" style="animation-delay:.2s">
     <text class="ascii" xml:space="preserve" x="40" y="160">            .:::::::::::::.</text>
     <text class="ascii" xml:space="preserve" x="40" y="184">        .::''             ''::.</text>
@@ -56,25 +56,25 @@
     <circle cx="220" cy="273" r="18" fill="url(#eye)"/>
     <circle cx="211" cy="264" r="5" fill="#fff" opacity=".85"/>
   </g>
-  <text class="cap" x="220" y="440" text-anchor="middle">o olho que tudo monitora</text>
+  <text class="cap" x="220" y="440" text-anchor="middle">always watching.</text>
 
   <!-- infos -->
   <g>
     <text class="l" x="500" y="118" style="animation-delay:.3s"><tspan class="prompt">jean</tspan><tspan class="at">@</tspan><tspan class="host">homelab</tspan></text>
     <text class="l dim" x="500" y="142" style="animation-delay:.35s">────────────────────────────────</text>
-    <text class="l" x="500" y="172" style="animation-delay:.45s"><tspan class="k">Função</tspan><tspan class="v" x="670">TI · Infra · NOC → SOC</tspan></text>
-    <text class="l" x="500" y="202" style="animation-delay:.55s"><tspan class="k">Local</tspan><tspan class="v" x="670">Brasil</tspan></text>
-    <text class="l" x="500" y="232" style="animation-delay:.65s"><tspan class="k">Uptime</tspan><tspan class="v" x="670">online desde 2020</tspan></text>
-    <text class="l" x="500" y="262" style="animation-delay:.75s"><tspan class="k">Monitoramento</tspan><tspan class="v" x="670">Zabbix · Grafana · Prometheus · Loki · Alloy</tspan></text>
-    <text class="l" x="500" y="292" style="animation-delay:.85s"><tspan class="k">Atendimento</tspan><tspan class="v" x="670">GLPI · Chatwoot · NovoSGA</tspan></text>
-    <text class="l" x="500" y="322" style="animation-delay:.95s"><tspan class="k">Telefonia</tspan><tspan class="v" x="670">Asterisk · FreePBX · Issabel</tspan></text>
-    <text class="l" x="500" y="352" style="animation-delay:1.05s"><tspan class="k">IA</tspan><tspan class="v" x="670">Ollama (local) · Claude Code · Codex · Hermes</tspan></text>
-    <text class="l" x="500" y="382" style="animation-delay:1.15s"><tspan class="k">Memória</tspan><tspan class="v" x="670">ai-memory — agentes que não esquecem</tspan></text>
-    <text class="l" x="500" y="412" style="animation-delay:1.25s"><tspan class="k">Containers</tspan><tspan class="v" x="670">Docker · Nginx Proxy Manager</tspan></text>
-    <text class="l" x="500" y="442" style="animation-delay:1.35s"><tspan class="k">Shell</tspan><tspan class="v" x="670">bash · PowerShell · .cmd de dois cliques</tspan></text>
-    <text class="l" x="500" y="472" style="animation-delay:1.45s"><tspan class="k">Linguagens</tspan><tspan class="v" x="670">Python · Go · TypeScript · PHP · Ruby</tspan></text>
+    <text class="l" x="500" y="172" style="animation-delay:.45s"><tspan class="k">Role</tspan><tspan class="v" x="670">Infra · Observability · AI Engineering</tspan></text>
+    <text class="l" x="500" y="202" style="animation-delay:.55s"><tspan class="k">Location</tspan><tspan class="v" x="670">Brazil</tspan></text>
+    <text class="l" x="500" y="232" style="animation-delay:.65s"><tspan class="k">Uptime</tspan><tspan class="v" x="670">online since 2020</tspan></text>
+    <text class="l" x="500" y="262" style="animation-delay:.75s"><tspan class="k">Observability</tspan><tspan class="v" x="670">Zabbix · Grafana · Prometheus · Loki · Alloy</tspan></text>
+    <text class="l" x="500" y="292" style="animation-delay:.85s"><tspan class="k">ITSM</tspan><tspan class="v" x="670">GLPI · Chatwoot · NovoSGA</tspan></text>
+    <text class="l" x="500" y="322" style="animation-delay:.95s"><tspan class="k">VoIP</tspan><tspan class="v" x="670">Asterisk · FreePBX · Issabel</tspan></text>
+    <text class="l" x="500" y="352" style="animation-delay:1.05s"><tspan class="k">AI</tspan><tspan class="v" x="670">Self-hosted LLMs · RAG · Ollama</tspan></text>
+    <text class="l" x="500" y="382" style="animation-delay:1.15s"><tspan class="k">Agents</tspan><tspan class="v" x="670">Claude Code · Jev · Codex · Hermes</tspan></text>
+    <text class="l" x="500" y="412" style="animation-delay:1.25s"><tspan class="k">Platform</tspan><tspan class="v" x="670">Linux · Docker · Nginx Proxy Manager</tspan></text>
+    <text class="l" x="500" y="442" style="animation-delay:1.35s"><tspan class="k">Automation</tspan><tspan class="v" x="670">bash · PowerShell · Go CLIs</tspan></text>
+    <text class="l" x="500" y="472" style="animation-delay:1.45s"><tspan class="k">Languages</tspan><tspan class="v" x="670">Python · Go · TypeScript · PHP · Ruby</tspan></text>
     <text class="l" x="500" y="502" style="animation-delay:1.55s"><tspan class="k">Homelab</tspan><tspan class="v" x="670">Sunshine + Moonlight · ~12 ms</tspan></text>
-    <text class="l" x="500" y="532" style="animation-delay:1.65s"><tspan class="k">Fora do term.</tspan><tspan class="v" x="670">anime · música · OSINT</tspan></text>
+    <text class="l" x="500" y="532" style="animation-delay:1.65s"><tspan class="k">Off-duty</tspan><tspan class="v" x="670">anime · music · OSINT</tspan></text>
 
     <g class="l" style="animation-delay:1.8s">
       <rect x="500" y="556" width="40" height="22" fill="#07060b"/>
