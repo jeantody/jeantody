@@ -11,9 +11,8 @@
 
 ### `> whoami`
 
-Sou o **Jean**, da TI. Passo os dias fazendo servidor contar o que está sentindo (Zabbix, Grafana, Loki e Prometheus), transformando tarefa repetida em **um `.cmd` de dois cliques** e testando **LLMs locais em português** para descobrir quais aguentam trabalho de verdade.
-
-Se tem um painel piscando em vermelho, provavelmente eu já estou olhando para ele. 👁️
+Sou o **Jean**. Passo os dias fazendo servidor contar o que está sentindo.
+Se tem um painel piscando em vermelho, provavelmente eu já estou olhando para ele.
 
 <img src="assets/neofetch.svg" width="100%" alt="neofetch: jean@homelab"/>
 
@@ -21,11 +20,11 @@ Se tem um painel piscando em vermelho, provavelmente eu já estou olhando para e
 
 | Frente | Em execução |
 |:--|:--|
-| 🔭 **Observabilidade** | Alloy → Loki/Prometheus → Grafana, alertas no Zabbix e um painel de SOC saindo do forno |
-| 🧠 **IA local** | Benchmark de LLMs de ~4B em PT-BR no Ollama, usando triagem de currículos e chamados de TI como teste real |
-| 🤖 **Agentes** | Claude Code, Codex e Hermes com memória de longo prazo via [ai-memory](https://github.com/akitaonrails/ai-memory) |
-| 🪛 **Automação** | Pós-instalação de Windows por pendrive e instaladores de agentes Zabbix/GLPI em dois cliques |
-| ☎️ **Telefonia** | Asterisk/FreePBX com métricas de ramais e troncos no Prometheus |
+| 🔭 **Observabilidade** | Alloy → Loki/Prometheus → Grafana, alertas no Zabbix e muitos dashboards|
+| 🧠 **IA local** | LLMs de ~4B + RAG |
+| 🤖 **Agentes** | Claude Code, Jev, Codex e Hermes com memória de longo prazo via [ai-memory](https://github.com/akitaonrails/ai-memory) |
+| 🪛 **Automação** | Instalação Windows + Zabbix/GLPI em dois cliques |
+| ☎️ **Telefonia** | Asterisk/FreePBX/Issabel com métricas de ramais e operador |
 | 🖥️ **Homelab** | Um notebook virou meu 3º monitor com Sunshine + Moonlight (~12 ms) |
 
 ### `> grafana --painel jeantody`
@@ -48,16 +47,6 @@ Se tem um painel piscando em vermelho, provavelmente eu já estou olhando para e
   <img src="https://img.shields.io/badge/Claude_Code-d97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code"/>
 </p>
 
-### `> ls ~/projetos --publicos`
-
-| Projeto | O que faz |
-|:--|:--|
-| 📦 [**zabbix_container_mysql**](https://github.com/jeantody/zabbix_container_mysql) | Zabbix com MySQL em container, pronto para subir |
-| 📐 [**Zabbix_Templates**](https://github.com/jeantody/Zabbix_Templates) | Templates de monitoramento para Zabbix |
-| 🧾 [**odoo16_install_script_pt**](https://github.com/jeantody/odoo16_install_script_pt) | Script simples para instalar o Odoo 16 |
-| 🎫 [**novosga_NomeNaSenha_TriagemLimpa**](https://github.com/jeantody/novosga_NomeNaSenha_TriagemLimpa) | NovoSGA ajustado: nome na senha e triagem mais limpa |
-| 🛰️ [**NetProtocol-Explorer**](https://github.com/jeantody/NetProtocol-Explorer) | Dissecação de rede ao vivo com TShark, camadas OSI e TCP/IP |
-| 🧠 [**ai-memory-hermes-plugin**](https://github.com/jeantody/ai-memory-hermes-plugin) | Memória do ai-memory para o Hermes Agent |
 
 ### `> mpv sinal.mp4`
 
