@@ -1,18 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110">
-  <defs>
-    <linearGradient id="g" x1="0" x2="1">
-      <stop offset="0" stop-color="#ff2bd6" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#ff2bd6"/>
-      <stop offset="1" stop-color="#00e5ff" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150">
   <style>
-    text { font-family: 'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace; font-size: 16px; fill: #8b84a8; letter-spacing: 2px; }
-    .w { animation: wave 3s infinite ease-in-out; transform-origin: center; }
-    .f { animation: flick 5s infinite; }
-    @keyframes wave { 0%,100% { transform: scaleY(1); } 50% { transform: scaleY(.35); } }
-    @keyframes flick { 0%,100% { opacity: 1; } 61% { opacity: 1; } 62% { opacity: .3; } 63% { opacity: 1; } 65% { opacity: .5; } 66% { opacity: 1; } }
+    text { font-family: 'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace; font-size: 15px; fill: #8f86a6; letter-spacing: 3px; }
+    .jp { font-family: 'Noto Sans CJK JP','Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo',sans-serif; fill: #6e6660; font-size: 13px; letter-spacing: 4px; }
+    .hum { animation: hum 3.2s infinite ease-in-out; }
+    .hum2 { animation: hum 4.1s .7s infinite ease-in-out; }
+    .pulse { animation: pulse 5s infinite linear; }
+    .f { animation: flick 6s infinite; }
+    @keyframes hum { 50% { opacity: .45; } }
+    @keyframes pulse { from { offset-distance: 0%; opacity: 0; } 5% { opacity: 1; } 95% { opacity: 1; } to { offset-distance: 100%; opacity: 0; } }
+    @keyframes flick { 0%,60%,64%,100% { opacity: 1; } 61% { opacity: .25; } 62% { opacity: .9; } 63% { opacity: .4; } }
   </style>
-  <path class="w" d="M0 40 Q 75 10 150 40 T 300 40 T 450 40 T 600 40 T 750 40 T 900 40 T 1050 40 T 1200 40" fill="none" stroke="url(#g)" stroke-width="2"/>
-  <text class="f" x="600" y="92" text-anchor="middle">// end of transmission · signal held 24/7</text>
+  <!-- poles -->
+  <g fill="#1f1b22">
+    <rect x="96" y="8" width="8" height="142"/><rect x="66" y="22" width="68" height="6"/><rect x="76" y="36" width="48" height="4"/>
+    <rect x="1096" y="8" width="8" height="142"/><rect x="1066" y="22" width="68" height="6"/><rect x="1076" y="36" width="48" height="4"/>
+  </g>
+  <!-- wires -->
+  <g fill="none" stroke-width="1.4">
+    <path class="hum"  id="w1" d="M70 24 Q600 104 1070 24" stroke="#3b3540"/>
+    <path class="hum2" d="M130 24 Q600 96 1130 24" stroke="#3b3540"/>
+    <path class="hum2" d="M80 38 Q600 112 1080 38" stroke="#332e38"/>
+    <path class="hum"  d="M120 38 Q600 106 1120 38" stroke="#332e38"/>
+  </g>
+  <!-- a red signal travelling down the line -->
+  <circle r="3.5" fill="#e0384f" class="pulse" style="offset-path: path('M70 24 Q600 104 1070 24');"/>
+  <text class="f" x="600" y="124" text-anchor="middle">// end of transmission · signal held 24/7</text>
+  <text class="jp" x="600" y="144" text-anchor="middle">接続終了</text>
 </svg>
