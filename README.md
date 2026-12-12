@@ -1,13 +1,6 @@
-<div align="center">
+### `> Welcome_to_the_Singularity.mp4`
 
-<img src="assets/header.svg" width="100%" alt="jeantody — infraestrutura, observabilidade, IA local e automação"/>
-
-<a href="https://github.com/jeantody?tab=repositories"><img src="https://img.shields.io/badge/TI_·_Infra-NOC_→_SOC-ff2bd6?style=for-the-badge&labelColor=0e0a1a" alt="TI · Infra"/></a>
-<img src="https://img.shields.io/badge/IA-local_primeiro-00e5ff?style=for-the-badge&labelColor=0e0a1a" alt="IA local"/>
-<img src="https://img.shields.io/badge/Brasil-🇧🇷-7ee787?style=for-the-badge&labelColor=0e0a1a" alt="Brasil"/>
-<img src="https://komarev.com/ghpvc/?username=jeantody&label=VISITAS&color=a855f7&style=for-the-badge" alt="visitas"/>
-
-</div>
+https://github.com/user-attachments/assets/a66b4a09-8c1d-4445-9994-26311aaadace
 
 ### `> whoami`
 
@@ -46,12 +39,6 @@ Se tem um painel piscando em vermelho, provavelmente eu já estou olhando para e
   <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
   <img src="https://img.shields.io/badge/Claude_Code-d97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code"/>
 </p>
-
-
-### `> mpv sinal.mp4`
-
-https://github.com/user-attachments/assets/a66b4a09-8c1d-4445-9994-26311aaadace
-
 <sub>🎞️ Fora do terminal: anime (de preferência com upscale), música com letra sincronizada e uma pitada de OSINT.</sub>
 
 ### `> git log --graph --ultimo-ano`
