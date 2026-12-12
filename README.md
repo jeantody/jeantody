@@ -23,7 +23,7 @@ I design the observability, automation and self-hosted AI that keep multi-site i
 
 ### `> grafana --dashboard jeantody`
 
-<img src="assets/painel.svg?v=3" width="100%" alt="Grafana-style status dashboard"/>
+<img src="assets/painel.svg?v=4" width="100%" alt="Grafana-style status dashboard"/>
 
 ### `> ls ~/stack`
 

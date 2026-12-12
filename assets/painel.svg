@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="716" viewBox="0 0 1200 716">
   <defs>
     <linearGradient id="bar" x1="0" x2="1">
-      <stop offset="0" stop-color="#6e1a24"/>
-      <stop offset=".75" stop-color="#a3192b"/>
+      <stop offset="0" stop-color="#7cc4ad"/>
+      <stop offset=".75" stop-color="#d9a45b"/>
       <stop offset="1" stop-color="#e0384f"/>
     </linearGradient>
-    <linearGradient id="gG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0384f" stop-opacity=".13"/><stop offset="1" stop-color="#e0384f" stop-opacity="0"/></linearGradient>
+    <linearGradient id="gG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cc4ad" stop-opacity=".13"/><stop offset="1" stop-color="#7cc4ad" stop-opacity="0"/></linearGradient>
     <linearGradient id="gB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d99aa6" stop-opacity=".13"/><stop offset="1" stop-color="#d99aa6" stop-opacity="0"/></linearGradient>
-    <linearGradient id="gY" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0384f" stop-opacity=".10"/><stop offset="1" stop-color="#e0384f" stop-opacity="0"/></linearGradient>
+    <linearGradient id="gY" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9a45b" stop-opacity=".11"/><stop offset="1" stop-color="#d9a45b" stop-opacity="0"/></linearGradient>
     <linearGradient id="gN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8f86a6" stop-opacity=".12"/><stop offset="1" stop-color="#8f86a6" stop-opacity="0"/></linearGradient>
     <pattern id="scan" width="4" height="3" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#efe6d6" opacity=".03"/></pattern>
     <radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".45"/></radialGradient>
@@ -46,7 +46,7 @@
     </g>
     <g transform="translate(1062 -4)">
       <rect width="98" height="32" rx="4" fill="#121014" stroke="#2a2228"/>
-      <circle class="live" cx="18" cy="16" r="5" fill="#e0384f"/>
+      <circle class="live" cx="18" cy="16" r="5" fill="#7cc4ad"/>
       <text class="pill" x="32" y="21">live</text>
     </g>
   </g>
@@ -56,8 +56,8 @@
     <rect class="panel" width="376" height="200" rx="4"/>
     <text class="ptitle" x="14" y="27">Observability — Full-Stack Telemetry</text>
     <rect class="glow" x="14" y="44" width="348" height="100" rx="3" fill="url(#gG)"/>
-    <rect x="14" y="44" width="3" height="100" fill="#e0384f"/>
-    <text class="state" x="188" y="98" text-anchor="middle" fill="#efe6d6">OPERATIONAL</text>
+    <rect x="14" y="44" width="3" height="100" fill="#7cc4ad"/>
+    <text class="state" x="188" y="98" text-anchor="middle" fill="#7cc4ad">OPERATIONAL</text>
     <text class="meta mono" x="188" y="124" text-anchor="middle">METRICS · LOGS · ALERTS</text>
     <text class="desc" x="14" y="178">Zabbix + Prometheus + Loki → Grafana, multi-site.</text>
   </g>
@@ -74,8 +74,8 @@
     <rect class="panel" width="376" height="200" rx="4"/>
     <text class="ptitle" x="14" y="27">AI — Self-Hosted Inference</text>
     <rect class="glow" x="14" y="44" width="348" height="100" rx="3" fill="url(#gG)"/>
-    <rect x="14" y="44" width="3" height="100" fill="#e0384f"/>
-    <text class="state" x="188" y="98" text-anchor="middle" fill="#efe6d6">OPERATIONAL</text>
+    <rect x="14" y="44" width="3" height="100" fill="#7cc4ad"/>
+    <text class="state" x="188" y="98" text-anchor="middle" fill="#7cc4ad">OPERATIONAL</text>
     <text class="meta mono" x="188" y="124" text-anchor="middle">ON-PREM · RAG · NO DATA LEAKS</text>
     <text class="desc" x="14" y="178">Private LLMs benchmarked on real workloads.</text>
   </g>
@@ -85,8 +85,8 @@
     <rect class="panel" width="376" height="200" rx="4"/>
     <text class="ptitle" x="14" y="27">Automation — Zero-Touch Provisioning</text>
     <rect class="glow" x="14" y="44" width="348" height="100" rx="3" fill="url(#gG)"/>
-    <rect x="14" y="44" width="3" height="100" fill="#e0384f"/>
-    <text class="state" x="188" y="98" text-anchor="middle" fill="#efe6d6">OPERATIONAL</text>
+    <rect x="14" y="44" width="3" height="100" fill="#7cc4ad"/>
+    <text class="state" x="188" y="98" text-anchor="middle" fill="#7cc4ad">OPERATIONAL</text>
     <text class="meta mono" x="188" y="124" text-anchor="middle">SHA-256 VERIFIED · AUTO-ENROLLED</text>
     <text class="desc" x="14" y="178">Windows fleet deploy + Zabbix/GLPI enrollment.</text>
   </g>
@@ -94,16 +94,16 @@
     <rect class="panel" width="376" height="200" rx="4"/>
     <text class="ptitle" x="14" y="27">Monster — Operator Fuel</text>
     <rect x="14" y="44" width="348" height="86" rx="3" fill="url(#gY)"/>
-    <text x="188" y="100" text-anchor="middle" font-size="52" font-weight="700" fill="#e0384f">
+    <text x="188" y="100" text-anchor="middle" font-size="52" font-weight="700" fill="#d9a45b">
       <tspan class="mono">78%</tspan>
     </text>
-    <text x="188" y="124" text-anchor="middle" font-size="12" font-weight="700" fill="#e0384f" letter-spacing="1.5">DEGRADED</text>
+    <text x="188" y="124" text-anchor="middle" font-size="12" font-weight="700" fill="#d9a45b" letter-spacing="1.5">DEGRADED</text>
     <rect x="14" y="142" width="348" height="12" rx="2" fill="#1c181e"/>
     <rect x="14" y="142" width="271" height="12" rx="2" fill="url(#bar)">
       <animate attributeName="width" values="271;258;290;276;271" dur="6s" repeatCount="indefinite"/>
     </rect>
-    <line x1="275" y1="138" x2="275" y2="158" stroke="#d99aa6" stroke-width="2"/>
-    <line x1="327" y1="138" x2="327" y2="158" stroke="#efe6d6" stroke-width="2"/>
+    <line x1="275" y1="138" x2="275" y2="158" stroke="#d9a45b" stroke-width="2"/>
+    <line x1="327" y1="138" x2="327" y2="158" stroke="#e0384f" stroke-width="2"/>
     <text class="desc" x="14" y="182">Thresholds: 75 / 90 %. Crack another can.</text>
   </g>
   <g transform="translate(804 286)">
@@ -130,8 +130,8 @@
       <line x1="60" y1="108" x2="1140" y2="108"/>
       <line x1="60" y1="158" x2="1140" y2="158"/>
     </g>
-    <path d="M60 130 h60 l8 -10 l8 20 l10 -60 l10 80 l8 -30 h16 h60 l8 -10 l8 20 l10 -60 l10 80 l8 -30 h16 h60 l8 -10 l8 20 l10 -60 l10 80 l8 -30 h16 h60 l8 -10 l8 20 l10 -60 l10 80 l8 -30 h16 h60 l8 -10 l8 20 l10 -60 l10 80 l8 -30 h16 h60 l8 -10 l8 20 l10 -60 l10 80 l8 -30 h16 h60 l8 -10 l8 20 l10 -60 l10 80 l8 -30 h16 h60 l8 -10 l8 20 l10 -60 l10 80 l8 -30 h16 h60 l8 -10 l8 20 l10 -60 l10 80 l8 -30 h16" fill="none" stroke="#e0384f" stroke-width="2.2" stroke-linejoin="round" class="beat"/>
-    <circle cx="20" cy="182" r="5" fill="#e0384f"/>
+    <path d="M60 130 h60 l8 -10 l8 20 l10 -60 l10 80 l8 -30 h16 h60 l8 -10 l8 20 l10 -60 l10 80 l8 -30 h16 h60 l8 -10 l8 20 l10 -60 l10 80 l8 -30 h16 h60 l8 -10 l8 20 l10 -60 l10 80 l8 -30 h16 h60 l8 -10 l8 20 l10 -60 l10 80 l8 -30 h16 h60 l8 -10 l8 20 l10 -60 l10 80 l8 -30 h16 h60 l8 -10 l8 20 l10 -60 l10 80 l8 -30 h16 h60 l8 -10 l8 20 l10 -60 l10 80 l8 -30 h16 h60 l8 -10 l8 20 l10 -60 l10 80 l8 -30 h16" fill="none" stroke="#7cc4ad" stroke-width="2.2" stroke-linejoin="round" class="beat"/>
+    <circle cx="20" cy="182" r="5" fill="#7cc4ad"/>
     <text class="desc" x="32" y="186">OPERATIONAL since 2020-08-20  ·  SLA subject to the Monster panel</text>
   </g>
   <rect width="1200" height="716" rx="6" fill="url(#scan)"/>
