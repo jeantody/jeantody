@@ -19,7 +19,7 @@ Se tem um painel piscando em vermelho, provavelmente eu já estou olhando para e
 
 ### `> cat /var/log/agora.log`
 
-| | |
+| Frente | Em execução |
 |:--|:--|
 | 🔭 **Observabilidade** | Alloy → Loki/Prometheus → Grafana, alertas no Zabbix e um painel de SOC saindo do forno |
 | 🧠 **IA local** | Benchmark de LLMs de ~4B em PT-BR no Ollama, usando triagem de currículos e chamados de TI como teste real |
