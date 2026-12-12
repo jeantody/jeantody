@@ -7,7 +7,7 @@ If a dashboard is blinking red, I'm probably already looking at it.
 
 I design the observability, automation and self-hosted AI that keep multi-site infrastructure running: from the first packet to the 3 a.m. alert.
 
-<img src="assets/neofetch.svg?v=2" width="100%" alt="neofetch: jean@homelab"/>
+<img src="assets/neofetch.svg?v=3" width="100%" alt="neofetch: jean@navi"/>
 
 ### `> tail -f /var/log/now.log`
 
@@ -19,7 +19,7 @@ I design the observability, automation and self-hosted AI that keep multi-site i
 | 🤖 **Agents** | Claude Code, Jev, Codex and Hermes with persistent long-term memory via [ai-memory](https://github.com/akitaonrails/ai-memory) |
 | ⚙️ **Automation** | Zero-touch Windows fleet provisioning: hash-verified offline installers, naming policy and auto-enrollment in Zabbix/GLPI |
 | ☎️ **VoIP** | Asterisk/FreePBX/Issabel instrumented with extension, trunk and operator metrics in Prometheus |
-| 🖥️ **Homelab** | Turned a laptop into a third monitor with Sunshine + Moonlight (~12 ms latency) |
+| 🖥️ **Homelab** | Proxmox VE hypervisor and a NAS for storage, plus a laptop turned third monitor with Sunshine + Moonlight (~12 ms latency) |
 
 ### `> grafana --dashboard jeantody`
 
@@ -28,10 +28,12 @@ I design the observability, automation and self-hosted AI that keep multi-site i
 ### `> ls ~/stack`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,powershell,py,go,ts,php,ruby,docker&perline=10&theme=dark" alt="stack 1"/>
+  <img src="https://skillicons.dev/icons?i=linux,debian,bash,powershell,py,go,ts,php,ruby,docker&perline=10&theme=dark" alt="stack 1"/>
   <br/>
   <img src="https://skillicons.dev/icons?i=grafana,prometheus,nginx,mysql,postgres,cloudflare,git,githubactions,vscode,md&perline=10&theme=dark" alt="stack 2"/>
   <br/>
+  <img src="https://img.shields.io/badge/Proxmox_VE-e57000?style=flat-square&logo=proxmox&logoColor=white" alt="Proxmox VE"/>
+  <img src="https://img.shields.io/badge/NAS-3a3f4b?style=flat-square" alt="NAS"/>
   <img src="https://img.shields.io/badge/Zabbix-d40000?style=flat-square" alt="Zabbix"/>
   <img src="https://img.shields.io/badge/Loki-f46800?style=flat-square&logo=grafana&logoColor=white" alt="Loki"/>
   <img src="https://img.shields.io/badge/GLPI-0c2c64?style=flat-square" alt="GLPI"/>

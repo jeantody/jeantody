@@ -1,94 +1,209 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="690" viewBox="0 0 1200 690">
   <defs>
-    <linearGradient id="eye" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ff2bd6"/>
-      <stop offset=".5" stop-color="#a855f7"/>
-      <stop offset="1" stop-color="#00e5ff"/>
-    </linearGradient>
-    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
-      <rect width="4" height="1.5" fill="#fff" opacity=".025"/>
+    <radialGradient id="vig" cx=".5" cy=".5" r=".75">
+      <stop offset=".55" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".55"/>
+    </radialGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#a3192b" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#a3192b" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="scan" width="4" height="3" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#efe6d6" opacity=".03"/>
     </pattern>
+    <filter id="soft"><feGaussianBlur stdDeviation="1.1"/></filter>
+    <clipPath id="win"><rect x="1" y="1" width="1198" height="688" rx="6"/></clipPath>
   </defs>
   <style>
-    text { font-family: 'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace; font-size: 18px; }
-    .ascii { fill: url(#eye); font-size: 18px; font-weight: 700; white-space: pre; }
-    .cap { fill: #6f6890; font-size: 14px; font-style: italic; }
-    .k { fill: #ff2bd6; font-weight: 700; }
-    .v { fill: #d6d1ee; }
-    .dim { fill: #6f6890; }
-    .host { fill: #00e5ff; font-weight: 700; }
-    .at { fill: #ff2bd6; font-weight: 700; }
-    .prompt { fill: #7ee787; }
-    .title { fill: #8b84a8; font-size: 14px; }
+    text { font-family: 'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace; font-size: 17px; }
+    .a { font-size: 17px; font-weight: 700; white-space: pre; }
+    .lid { fill: #efe6d6; }
+    .lash { fill: #8f86a6; }
+    .sc { fill: #5a5350; }
+    .iris { fill: #e0384f; }
+    .hi { fill: #fff7ea; }
+    .o { fill: transparent; }
+    .cap { fill: #8f86a6; font-size: 13px; letter-spacing: 3px; }
+    .jp { font-family: 'Noto Sans CJK JP','Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo',sans-serif; }
+    .k { fill: #e0384f; font-weight: 700; }
+    .v { fill: #e6dccb; }
+    .dim { fill: #6e6660; }
+    .host { fill: #d99aa6; font-weight: 700; }
+    .user { fill: #efe6d6; font-weight: 700; }
+    .at { fill: #e0384f; font-weight: 700; }
+    .title { fill: #8f86a6; font-size: 13px; letter-spacing: 2px; }
     .l { animation: in .35s ease-out backwards; }
-    .pupil { animation: look 6s infinite ease-in-out; }
-    .cur { fill: #00e5ff; animation: blink 1s infinite step-end; }
+    .cur { fill: #e0384f; animation: blink 1s infinite step-end; }
+    .fr { opacity: 0; animation: 12s infinite step-end; }
+    .f-c { animation-name: fc; } .f-l { animation-name: fl; }
+    .f-r { animation-name: frr; } .f-x { animation-name: fx; }
+    @keyframes fc  { 0% {opacity:1} 28% {opacity:0} 31% {opacity:1} 52% {opacity:0} 66% {opacity:1} 84% {opacity:0} 86% {opacity:1} }
+    @keyframes fx  { 0% {opacity:0} 28% {opacity:1} 31% {opacity:0} 84% {opacity:1} 86% {opacity:0} }
+    @keyframes fl  { 0% {opacity:0} 52% {opacity:1} 59% {opacity:0} }
+    @keyframes frr { 0% {opacity:0} 59% {opacity:1} 66% {opacity:0} }
+    .glitch { animation: gl 7s infinite steps(1); }
+    @keyframes gl { 0%,93%,100% { transform: translate(0,0); opacity:0; } 94% { transform: translate(3px,0); opacity:.8; } 96% { transform: translate(-2px,1px); opacity:.6; } 98% { opacity:0; } }
+    .hum { animation: hum 3.2s infinite ease-in-out; }
+    @keyframes hum { 50% { opacity: .55; } }
     @keyframes in { from { opacity: 0; transform: translateX(-8px); } }
-    @keyframes blink { 50% { opacity: 0; } }
-    @keyframes look { 0%,30%,100% { transform: translateX(0); } 40%,55% { transform: translateX(-9px); } 65%,80% { transform: translateX(9px); } }
+    .flick { animation: fk 9s infinite steps(1); }
+    @keyframes fk { 0%,46%,49%,100% { opacity: 0; } 47% { opacity: .06; } 48% { opacity: .02; } }
   </style>
 
-  <rect x="1" y="1" width="1198" height="638" rx="14" fill="#0a0911" stroke="#2a2140" stroke-width="2"/>
-  <path d="M1 15 a14 14 0 0 1 14 -14 H1185 a14 14 0 0 1 14 14 V44 H1 Z" fill="#14111f"/>
-  <circle cx="30" cy="23" r="7" fill="#ff5f57"/>
-  <circle cx="54" cy="23" r="7" fill="#febc2e"/>
-  <circle cx="78" cy="23" r="7" fill="#28c840"/>
-  <text class="title" x="600" y="28" text-anchor="middle">jean@homelab: ~</text>
+  <g clip-path="url(#win)">
+  <rect width="1200" height="690" fill="#0b0a0d"/>
+  <ellipse cx="245" cy="388" rx="300" ry="210" fill="url(#glow)"/>
 
-  <text x="40" y="88"><tspan class="prompt">jean@homelab</tspan><tspan class="dim">:</tspan><tspan class="host">~</tspan><tspan class="dim">$ </tspan><tspan class="v">neofetch</tspan></text>
-
-  <!-- always watching. -->
-  <g xml:space="preserve" class="ascii l" style="animation-delay:.2s">
-    <text class="ascii" xml:space="preserve" x="40" y="160">            .:::::::::::::.</text>
-    <text class="ascii" xml:space="preserve" x="40" y="184">        .::''             ''::.</text>
-    <text class="ascii" xml:space="preserve" x="40" y="208">     .:''      .-'''''-.      '':.</text>
-    <text class="ascii" xml:space="preserve" x="40" y="232">   .:'       .'         '.       ':.</text>
-    <text class="ascii" xml:space="preserve" x="40" y="256">  ::        /             \        ::</text>
-    <text class="ascii" xml:space="preserve" x="40" y="280"> ::        |               |        ::</text>
-    <text class="ascii" xml:space="preserve" x="40" y="304">  ::        \             /        ::</text>
-    <text class="ascii" xml:space="preserve" x="40" y="328">   ':.       '.         .'       .:'</text>
-    <text class="ascii" xml:space="preserve" x="40" y="352">     '':.      '-.....-'      .:''</text>
-    <text class="ascii" xml:space="preserve" x="40" y="376">        '::..             ..::'</text>
-    <text class="ascii" xml:space="preserve" x="40" y="400">            '::::::::::::::'</text>
+  <!-- the wires hum -->
+  <g class="hum" fill="none" stroke="#3b3540" stroke-width="1.4">
+    <path d="M1116 96 Q553.0 166 -10 70"/>
+    <path d="M1184 103 Q587.0 183 -10 86"/>
+    <path d="M1116 110 Q553.0 200 -10 102"/>
+    <path d="M1184 117 Q587.0 218 -10 118"/>
   </g>
-  <g class="pupil">
-    <circle cx="220" cy="273" r="34" fill="none" stroke="url(#eye)" stroke-width="3"/>
-    <circle cx="220" cy="273" r="18" fill="url(#eye)"/>
-    <circle cx="211" cy="264" r="5" fill="#fff" opacity=".85"/>
+  <g fill="#1c191f">
+    <rect x="1145" y="48" width="10" height="690"/>
+    <rect x="1106" y="88" width="88" height="7"/>
+    <rect x="1118" y="104" width="64" height="5"/>
   </g>
-  <text class="cap" x="220" y="440" text-anchor="middle">always watching.</text>
 
-  <!-- infos -->
-  <g>
-    <text class="l" x="500" y="118" style="animation-delay:.3s"><tspan class="prompt">jean</tspan><tspan class="at">@</tspan><tspan class="host">homelab</tspan></text>
-    <text class="l dim" x="500" y="142" style="animation-delay:.35s">────────────────────────────────</text>
-    <text class="l" x="500" y="172" style="animation-delay:.45s"><tspan class="k">Role</tspan><tspan class="v" x="670">Infra · Observability · AI Engineering</tspan></text>
-    <text class="l" x="500" y="202" style="animation-delay:.55s"><tspan class="k">Location</tspan><tspan class="v" x="670">Brazil</tspan></text>
-    <text class="l" x="500" y="232" style="animation-delay:.65s"><tspan class="k">Uptime</tspan><tspan class="v" x="670">online since 2020</tspan></text>
-    <text class="l" x="500" y="262" style="animation-delay:.75s"><tspan class="k">Observability</tspan><tspan class="v" x="670">Zabbix · Grafana · Prometheus · Loki · Alloy</tspan></text>
-    <text class="l" x="500" y="292" style="animation-delay:.85s"><tspan class="k">ITSM</tspan><tspan class="v" x="670">GLPI · Chatwoot · NovoSGA</tspan></text>
-    <text class="l" x="500" y="322" style="animation-delay:.95s"><tspan class="k">VoIP</tspan><tspan class="v" x="670">Asterisk · FreePBX · Issabel</tspan></text>
-    <text class="l" x="500" y="352" style="animation-delay:1.05s"><tspan class="k">AI</tspan><tspan class="v" x="670">Self-hosted LLMs · RAG · Ollama</tspan></text>
-    <text class="l" x="500" y="382" style="animation-delay:1.15s"><tspan class="k">Agents</tspan><tspan class="v" x="670">Claude Code · Jev · Codex · Hermes</tspan></text>
-    <text class="l" x="500" y="412" style="animation-delay:1.25s"><tspan class="k">Platform</tspan><tspan class="v" x="670">Linux · Docker · Nginx Proxy Manager</tspan></text>
-    <text class="l" x="500" y="442" style="animation-delay:1.35s"><tspan class="k">Automation</tspan><tspan class="v" x="670">bash · PowerShell · Go CLIs</tspan></text>
-    <text class="l" x="500" y="472" style="animation-delay:1.45s"><tspan class="k">Languages</tspan><tspan class="v" x="670">Python · Go · TypeScript · PHP · Ruby</tspan></text>
-    <text class="l" x="500" y="502" style="animation-delay:1.55s"><tspan class="k">Homelab</tspan><tspan class="v" x="670">Sunshine + Moonlight · ~12 ms</tspan></text>
-    <text class="l" x="500" y="532" style="animation-delay:1.65s"><tspan class="k">Off-duty</tspan><tspan class="v" x="670">anime · music · OSINT</tspan></text>
+  <!-- red shadows -->
+  <g fill="#a3192b" opacity=".22" filter="url(#soft)">
+    <circle cx="205" cy="519" r="6"/>
+    <circle cx="373" cy="506" r="2.5"/>
+    <circle cx="460" cy="568" r="2.5"/>
+    <circle cx="227" cy="574" r="2.5"/>
+    <circle cx="299" cy="527" r="2.5"/>
+    <circle cx="84" cy="555" r="6"/>
+    <circle cx="75" cy="530" r="2.5"/>
+    <circle cx="322" cy="554" r="2.5"/>
+    <circle cx="463" cy="572" r="2.5"/>
+    <circle cx="154" cy="580" r="2.5"/>
+    <circle cx="335" cy="574" r="6"/>
+    <circle cx="65" cy="528" r="2.5"/>
+    <circle cx="325" cy="609" r="3.5"/>
+    <circle cx="188" cy="553" r="3.5"/>
+    <circle cx="316" cy="515" r="4.5"/>
+    <circle cx="326" cy="604" r="3.5"/>
+    <circle cx="92" cy="574" r="3.5"/>
+    <circle cx="230" cy="512" r="2.5"/>
+    <circle cx="328" cy="507" r="3.5"/>
+    <circle cx="294" cy="587" r="6"/>
+    <circle cx="437" cy="540" r="6"/>
+    <circle cx="339" cy="618" r="6"/>
+  </g>
 
-    <g class="l" style="animation-delay:1.8s">
-      <rect x="500" y="556" width="40" height="22" fill="#07060b"/>
-      <rect x="560" y="556" width="40" height="22" fill="#ff2b5e"/>
-      <rect x="600" y="556" width="40" height="22" fill="#7ee787"/>
-      <rect x="640" y="556" width="40" height="22" fill="#fade2a"/>
-      <rect x="680" y="556" width="40" height="22" fill="#5794f2"/>
-      <rect x="720" y="556" width="40" height="22" fill="#ff2bd6"/>
-      <rect x="760" y="556" width="40" height="22" fill="#00e5ff"/>
-      <rect x="800" y="556" width="40" height="22" fill="#f4f1ff"/>
+  <!-- title bar -->
+  <rect width="1200" height="44" fill="#121014"/>
+  <rect y="44" width="1200" height="1" fill="#2a2228"/>
+  <rect x="24" y="17" width="10" height="10" fill="#e0384f"/>
+  <text class="title" x="44" y="27">NAVI</text>
+  <text class="title" x="600" y="27" text-anchor="middle">jean@navi :: copland os enterprise</text>
+  <text class="title jp" x="1176" y="27" text-anchor="end">接続中</text>
+
+  <text x="30" y="88"><tspan class="user">jean</tspan><tspan class="at">@</tspan><tspan class="host">navi</tspan><tspan class="dim">:~$ </tspan><tspan class="v">neofetch</tspan></text>
+
+  <!-- the eye: four ASCII frames (open, left, right, closed) -->
+  <g class="l" style="animation-delay:.2s">
+    <g class="fr f-c">
+      <text class="a" xml:space="preserve" x="22" y="212"><tspan class="o">                                                 </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="234"><tspan class="o">               </tspan><tspan class="lash">/</tspan><tspan class="o">  </tspan><tspan class="lash">/</tspan><tspan class="o"> </tspan><tspan class="lid">---------</tspan><tspan class="o"> </tspan><tspan class="lash">\</tspan><tspan class="o">  </tspan><tspan class="lash">\</tspan><tspan class="o">               </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="256"><tspan class="o">         </tspan><tspan class="lash">/</tspan><tspan class="o">  </tspan><tspan class="lash">/</tspan><tspan class="lid">------/</tspan><tspan class="iris">###%#####</tspan><tspan class="lid">\------</tspan><tspan class="lash">\</tspan><tspan class="o">  </tspan><tspan class="lash">\</tspan><tspan class="o">         </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="278"><tspan class="o">        </tspan><tspan class="lid">----/</tspan><tspan class="sc">::::</tspan><tspan class="iris">###$$$@&amp;&amp;$$$%##</tspan><tspan class="sc">::::</tspan><tspan class="lid">\----</tspan><tspan class="o">        </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="300"><tspan class="o">     </tspan><tspan class="lid">--/</tspan><tspan class="sc">.....:::</tspan><tspan class="iris">#%%#&amp;&amp;%@&amp;&amp;%@@%###</tspan><tspan class="sc">:::.....</tspan><tspan class="lid">\--</tspan><tspan class="o">     </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="322"><tspan class="o">  </tspan><tspan class="lid">--/</tspan><tspan class="sc">........::</tspan><tspan class="iris">##$%@@@</tspan><tspan class="hi">@</tspan><tspan class="o">    </tspan><tspan class="iris">&amp;&amp;&amp;#$##</tspan><tspan class="sc">::........</tspan><tspan class="lid">\--</tspan><tspan class="o">  </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="344"><tspan class="o"> </tspan><tspan class="lid">&lt;</tspan><tspan class="sc">   ........::</tspan><tspan class="iris">###&amp;&amp;&amp;</tspan><tspan class="o">       </tspan><tspan class="iris">@@@%%#</tspan><tspan class="sc">::........   </tspan><tspan class="lid">&gt;</tspan><tspan class="o"> </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="366"><tspan class="o">  </tspan><tspan class="lid">--\</tspan><tspan class="sc">........::</tspan><tspan class="iris">##%$%%%</tspan><tspan class="o">     </tspan><tspan class="iris">&amp;&amp;&amp;#%##</tspan><tspan class="sc">::........</tspan><tspan class="lid">/--</tspan><tspan class="o">  </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="388"><tspan class="o">     </tspan><tspan class="lid">--\</tspan><tspan class="sc">.....:::</tspan><tspan class="iris">#$$#&amp;&amp;@%%&amp;@%%$###</tspan><tspan class="sc">:::.....</tspan><tspan class="lid">/--</tspan><tspan class="o">     </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="410"><tspan class="o">        </tspan><tspan class="lid">----\</tspan><tspan class="sc">::::</tspan><tspan class="iris">###%%%%%&amp;%%%$##</tspan><tspan class="sc">::::</tspan><tspan class="lid">/----</tspan><tspan class="o">        </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="432"><tspan class="o">             </tspan><tspan class="lid">------\</tspan><tspan class="iris">###$$####</tspan><tspan class="lid">/------</tspan><tspan class="o">             </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="454"><tspan class="o">                    </tspan><tspan class="lid">---------</tspan><tspan class="o">                    </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="476"><tspan class="o">                                                 </tspan></text>
+    </g>
+    <g class="fr f-l">
+      <text class="a" xml:space="preserve" x="22" y="212"><tspan class="o">                                                 </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="234"><tspan class="o">               </tspan><tspan class="lash">/</tspan><tspan class="o">  </tspan><tspan class="lash">/</tspan><tspan class="o"> </tspan><tspan class="lid">---------</tspan><tspan class="o"> </tspan><tspan class="lash">\</tspan><tspan class="o">  </tspan><tspan class="lash">\</tspan><tspan class="o">               </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="256"><tspan class="o">         </tspan><tspan class="lash">/</tspan><tspan class="o">  </tspan><tspan class="lash">/</tspan><tspan class="lid">------/</tspan><tspan class="iris">####</tspan><tspan class="sc">:::::</tspan><tspan class="lid">\------</tspan><tspan class="lash">\</tspan><tspan class="o">  </tspan><tspan class="lash">\</tspan><tspan class="o">         </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="278"><tspan class="o">        </tspan><tspan class="lid">----/</tspan><tspan class="iris">##$$@@&amp;&amp;$$%%#</tspan><tspan class="sc">::::::::::</tspan><tspan class="lid">\----</tspan><tspan class="o">        </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="300"><tspan class="o">     </tspan><tspan class="lid">--/</tspan><tspan class="sc">..</tspan><tspan class="iris">##%#&amp;&amp;%%@&amp;%%@@%###</tspan><tspan class="sc">::::::::.....</tspan><tspan class="lid">\--</tspan><tspan class="o">     </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="322"><tspan class="o">  </tspan><tspan class="lid">--/</tspan><tspan class="sc">.....</tspan><tspan class="iris">#$$@@@</tspan><tspan class="hi">@@</tspan><tspan class="o">    </tspan><tspan class="iris">&amp;&amp;&amp;$$#</tspan><tspan class="sc">::::::::........</tspan><tspan class="lid">\--</tspan><tspan class="o">  </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="344"><tspan class="o"> </tspan><tspan class="lid">&lt;</tspan><tspan class="sc">   .....</tspan><tspan class="iris">###&amp;&amp;</tspan><tspan class="o">        </tspan><tspan class="iris">@@%%#</tspan><tspan class="sc">::::::::........   </tspan><tspan class="lid">&gt;</tspan><tspan class="o"> </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="366"><tspan class="o">  </tspan><tspan class="lid">--\</tspan><tspan class="sc">.....</tspan><tspan class="iris">#%%%%%</tspan><tspan class="o">      </tspan><tspan class="iris">&amp;&amp;&amp;%%#</tspan><tspan class="sc">::::::::........</tspan><tspan class="lid">/--</tspan><tspan class="o">  </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="388"><tspan class="o">     </tspan><tspan class="lid">--\</tspan><tspan class="sc">..</tspan><tspan class="iris">##$#&amp;&amp;@@%&amp;@@%%$###</tspan><tspan class="sc">::::::::.....</tspan><tspan class="lid">/--</tspan><tspan class="o">     </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="410"><tspan class="o">        </tspan><tspan class="lid">----\</tspan><tspan class="iris">##%%%%&amp;&amp;%%$$#</tspan><tspan class="sc">::::::::::</tspan><tspan class="lid">/----</tspan><tspan class="o">        </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="432"><tspan class="o">             </tspan><tspan class="lid">------\</tspan><tspan class="iris">####</tspan><tspan class="sc">:::::</tspan><tspan class="lid">/------</tspan><tspan class="o">             </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="454"><tspan class="o">                    </tspan><tspan class="lid">---------</tspan><tspan class="o">                    </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="476"><tspan class="o">                                                 </tspan></text>
+    </g>
+    <g class="fr f-r">
+      <text class="a" xml:space="preserve" x="22" y="212"><tspan class="o">                                                 </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="234"><tspan class="o">               </tspan><tspan class="lash">/</tspan><tspan class="o">  </tspan><tspan class="lash">/</tspan><tspan class="o"> </tspan><tspan class="lid">---------</tspan><tspan class="o"> </tspan><tspan class="lash">\</tspan><tspan class="o">  </tspan><tspan class="lash">\</tspan><tspan class="o">               </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="256"><tspan class="o">         </tspan><tspan class="lash">/</tspan><tspan class="o">  </tspan><tspan class="lash">/</tspan><tspan class="lid">------/</tspan><tspan class="sc">:::::</tspan><tspan class="iris">###%</tspan><tspan class="lid">\------</tspan><tspan class="lash">\</tspan><tspan class="o">  </tspan><tspan class="lash">\</tspan><tspan class="o">         </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="278"><tspan class="o">        </tspan><tspan class="lid">----/</tspan><tspan class="sc">::::::::::</tspan><tspan class="iris">###$$@@&amp;&amp;$$%%</tspan><tspan class="lid">\----</tspan><tspan class="o">        </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="300"><tspan class="o">     </tspan><tspan class="lid">--/</tspan><tspan class="sc">.....::::::::</tspan><tspan class="iris">##%#&amp;&amp;%%@&amp;%%@@%###</tspan><tspan class="sc">..</tspan><tspan class="lid">\--</tspan><tspan class="o">     </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="322"><tspan class="o">  </tspan><tspan class="lid">--/</tspan><tspan class="sc">........::::::::</tspan><tspan class="iris">#$$@@@</tspan><tspan class="hi">@@</tspan><tspan class="o">    </tspan><tspan class="iris">&amp;&amp;&amp;$$#</tspan><tspan class="sc">.....</tspan><tspan class="lid">\--</tspan><tspan class="o">  </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="344"><tspan class="o"> </tspan><tspan class="lid">&lt;</tspan><tspan class="sc">   ........::::::::</tspan><tspan class="iris">###&amp;&amp;</tspan><tspan class="o">        </tspan><tspan class="iris">@@%%#</tspan><tspan class="sc">.....   </tspan><tspan class="lid">&gt;</tspan><tspan class="o"> </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="366"><tspan class="o">  </tspan><tspan class="lid">--\</tspan><tspan class="sc">........::::::::</tspan><tspan class="iris">#%%%%%</tspan><tspan class="o">      </tspan><tspan class="iris">&amp;&amp;&amp;%%#</tspan><tspan class="sc">.....</tspan><tspan class="lid">/--</tspan><tspan class="o">  </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="388"><tspan class="o">     </tspan><tspan class="lid">--\</tspan><tspan class="sc">.....::::::::</tspan><tspan class="iris">##$#&amp;&amp;@@%&amp;@@%%$###</tspan><tspan class="sc">..</tspan><tspan class="lid">/--</tspan><tspan class="o">     </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="410"><tspan class="o">        </tspan><tspan class="lid">----\</tspan><tspan class="sc">::::::::::</tspan><tspan class="iris">###%%%%&amp;&amp;%%$$</tspan><tspan class="lid">/----</tspan><tspan class="o">        </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="432"><tspan class="o">             </tspan><tspan class="lid">------\</tspan><tspan class="sc">:::::</tspan><tspan class="iris">###$</tspan><tspan class="lid">/------</tspan><tspan class="o">             </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="454"><tspan class="o">                    </tspan><tspan class="lid">---------</tspan><tspan class="o">                    </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="476"><tspan class="o">                                                 </tspan></text>
+    </g>
+    <g class="fr f-x">
+      <text class="a" xml:space="preserve" x="22" y="212"><tspan class="o">                                                 </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="234"><tspan class="o">                                                 </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="256"><tspan class="o">                                                 </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="278"><tspan class="o">                                                 </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="300"><tspan class="o">                                                 </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="322"><tspan class="o">                                                 </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="344"><tspan class="o"> </tspan><tspan class="lid">&lt;-\</tspan><tspan class="o">                                         </tspan><tspan class="lid">/-&gt;</tspan><tspan class="o"> </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="366"><tspan class="o">    </tspan><tspan class="lid">-----\</tspan><tspan class="o">                             </tspan><tspan class="lid">/-----</tspan><tspan class="o">    </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="388"><tspan class="o">         </tspan><tspan class="lash">\</tspan><tspan class="lid">-----------------------------</tspan><tspan class="lash">/</tspan><tspan class="o">         </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="410"><tspan class="o">            </tspan><tspan class="lash">\</tspan><tspan class="o">  </tspan><tspan class="lash">\</tspan><tspan class="o">  </tspan><tspan class="lash">\</tspan><tspan class="o">           </tspan><tspan class="lash">/</tspan><tspan class="o">  </tspan><tspan class="lash">/</tspan><tspan class="o">  </tspan><tspan class="lash">/</tspan><tspan class="o">            </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="432"><tspan class="o">                                                 </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="454"><tspan class="o">                                                 </tspan></text>
+      <text class="a" xml:space="preserve" x="22" y="476"><tspan class="o">                                                 </tspan></text>
     </g>
   </g>
+  <text class="cap" x="272" y="520" text-anchor="middle">PRESENT DAY · PRESENT TIME</text>
 
-  <text x="40" y="610"><tspan class="prompt">jean@homelab</tspan><tspan class="dim">:</tspan><tspan class="host">~</tspan><tspan class="dim">$ </tspan><tspan class="cur">▌</tspan></text>
+  <!-- infos -->
+  <text class="l" x="545" y="118" style="animation-delay:.3s"><tspan class="user">jean</tspan><tspan class="at">@</tspan><tspan class="host">navi</tspan><tspan class="dim jp">  ― ワイヤードに接続</tspan></text>
+  <g class="glitch" aria-hidden="true"><text x="545" y="118" fill="#e0384f" opacity=".7"><tspan>jean@navi</tspan></text></g>
+  <text class="l dim" x="545" y="142" style="animation-delay:.35s">──────────────────────────────────</text>
+    <text class="l" x="545" y="172" style="animation-delay:0.45s"><tspan class="k">Role</tspan><tspan class="v" x="715">Infra · Observability · AI Engineering</tspan></text>
+    <text class="l" x="545" y="200" style="animation-delay:0.53s"><tspan class="k">Location</tspan><tspan class="v" x="715">Brazil</tspan></text>
+    <text class="l" x="545" y="228" style="animation-delay:0.61s"><tspan class="k">Uptime</tspan><tspan class="v" x="715">online since 2020</tspan></text>
+    <text class="l" x="545" y="256" style="animation-delay:0.69s"><tspan class="k">Observability</tspan><tspan class="v" x="715">Zabbix · Grafana · Prometheus · Loki · Alloy</tspan></text>
+    <text class="l" x="545" y="284" style="animation-delay:0.77s"><tspan class="k">ITSM</tspan><tspan class="v" x="715">GLPI · Chatwoot · NovoSGA</tspan></text>
+    <text class="l" x="545" y="312" style="animation-delay:0.85s"><tspan class="k">VoIP</tspan><tspan class="v" x="715">Asterisk · FreePBX · Issabel</tspan></text>
+    <text class="l" x="545" y="340" style="animation-delay:0.93s"><tspan class="k">AI</tspan><tspan class="v" x="715">Self-hosted LLMs · RAG · Ollama</tspan></text>
+    <text class="l" x="545" y="368" style="animation-delay:1.01s"><tspan class="k">Agents</tspan><tspan class="v" x="715">Claude Code · Jev · Codex · Hermes</tspan></text>
+    <text class="l" x="545" y="396" style="animation-delay:1.09s"><tspan class="k">Hypervisor</tspan><tspan class="v" x="715">Proxmox VE</tspan></text>
+    <text class="l" x="545" y="424" style="animation-delay:1.17s"><tspan class="k">Storage</tspan><tspan class="v" x="715">NAS</tspan></text>
+    <text class="l" x="545" y="452" style="animation-delay:1.25s"><tspan class="k">Platform</tspan><tspan class="v" x="715">Debian · Docker · Nginx Proxy Manager</tspan></text>
+    <text class="l" x="545" y="480" style="animation-delay:1.33s"><tspan class="k">Automation</tspan><tspan class="v" x="715">bash · PowerShell · Go CLIs</tspan></text>
+    <text class="l" x="545" y="508" style="animation-delay:1.41s"><tspan class="k">Languages</tspan><tspan class="v" x="715">Python · Go · TypeScript · PHP · Ruby</tspan></text>
+    <text class="l" x="545" y="536" style="animation-delay:1.49s"><tspan class="k">Homelab</tspan><tspan class="v" x="715">Sunshine + Moonlight · ~12 ms</tspan></text>
+    <text class="l" x="545" y="564" style="animation-delay:1.57s"><tspan class="k">Off-duty</tspan><tspan class="v" x="715">anime · music · OSINT</tspan></text>
+    <g class="l" style="animation-delay:1.75s">
+      <rect x="545" y="590" width="44" height="20" fill="#0b0a0d"/>
+      <rect x="589" y="590" width="44" height="20" fill="#3a1418"/>
+      <rect x="633" y="590" width="44" height="20" fill="#a3192b"/>
+      <rect x="677" y="590" width="44" height="20" fill="#e0384f"/>
+      <rect x="721" y="590" width="44" height="20" fill="#d99aa6"/>
+      <rect x="765" y="590" width="44" height="20" fill="#8f86a6"/>
+      <rect x="809" y="590" width="44" height="20" fill="#bdb3a2"/>
+      <rect x="853" y="590" width="44" height="20" fill="#efe6d6"/>
+    </g>
 
-  <rect x="1" y="1" width="1198" height="638" rx="14" fill="url(#scan)"/>
+  <text x="30" y="656"><tspan class="user">jean</tspan><tspan class="at">@</tspan><tspan class="host">navi</tspan><tspan class="dim">:~$ </tspan><tspan class="cur">█</tspan></text>
+  <text class="dim" x="1170" y="656" text-anchor="end" font-size="13">layer:07 · signal held 24/7</text>
+
+  <rect width="1200" height="690" fill="url(#scan)"/>
+  <rect width="1200" height="690" fill="url(#vig)"/>
+  <rect class="flick" width="1200" height="690" fill="#efe6d6" opacity="0"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="688" rx="6" fill="none" stroke="#2a2228" stroke-width="2"/>
 </svg>
